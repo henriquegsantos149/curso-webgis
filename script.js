@@ -337,6 +337,7 @@ function initEnrollmentForm() {
 
       // Send to our secure Vercel API
       fetch('/api/subscribe', {
+        keepalive: true,
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
